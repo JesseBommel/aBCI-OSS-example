@@ -66,6 +66,24 @@ Learn the basics of NumPy arrays, including creation, operations, and statistica
 
 :::
 
+::: {.g-col-12 .g-col-md-6}
+::: {.card}
+
+![Scikit-learn](https://www.pngkey.com/png/detail/70-701741_scikit-learn.png){.card-img-top}
+
+::: {.card-body}
+### [Scikit-learn](scikit_learn.ipynb)
+
+Learn all about scikit-learn for BCI in this beginner-friendly tutorial.
+
+**Topics**: Scikit-learn, Python, Estimators, Pipeline
+
+**Author**: Aalina Bilal, Jesse van Bommel, Joep Jacobs, Shriya Vadavalli
+:::
+
+:::
+:::
+
 ::: {.callout-tip}
 ## Want to add your notebook?
 
