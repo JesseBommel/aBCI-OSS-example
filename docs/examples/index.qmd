@@ -64,7 +64,6 @@ Learn the basics of NumPy arrays, including creation, operations, and statistica
 :::
 :::
 
-:::
 
 ::: {.g-col-12 .g-col-md-6}
 ::: {.card}
@@ -80,8 +79,9 @@ Learn all about scikit-learn for BCI in this beginner-friendly tutorial.
 
 **Author**: Aalina Bilal, Jesse van Bommel, Joep Jacobs, Shriya Vadavalli
 :::
-
 :::
+:::
+
 :::
 
 ::: {.callout-tip}
